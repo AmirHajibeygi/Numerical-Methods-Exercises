@@ -1,5 +1,10 @@
 # Numerical Methods: Linear Systems and Initial-Value Problems
 
+**NUMERICAL METHODS · SCIENTIFIC COMPUTING**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 A collection of early Python and MATLAB exercises exploring linear-system calculations and numerical methods for ordinary differential equations.
 
 ## What is included
