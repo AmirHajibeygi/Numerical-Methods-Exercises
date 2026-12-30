@@ -1,0 +1,3 @@
+# Dependencies inferred from project imports; versions are not pinned or independently verified.
+numpy
+sympy
