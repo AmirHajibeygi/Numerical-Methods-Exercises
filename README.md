@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="figures/numerical-cover.png" alt="Conceptual illustration of numerical analysis." width="680">
+
+<sub>Conceptual illustration of numerical analysis.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can linear systems and ordinary differential equations be solved numerically? |
+| **Method** | Explore elimination and iterative calculations alongside Euler and Runge–Kutta exercises in Python and MATLAB. |
+| **Result and scope** | The repository supplies educational implementations and runnable examples; method rankings should be checked on the actual problem. |
+
+**Contents:** [What is included](#what-is-included) · [Run the Python exercises](#run-the-python-exercises) · [Interpretation](#interpretation)
+
+**Related projects:** [hydraulic network solving](https://github.com/AmirHajibeygi/Hydraulic-Network-Newton-Homotopy)
+
+---
+
 A collection of early Python and MATLAB exercises exploring linear-system calculations and numerical methods for ordinary differential equations.
 
 ## What is included
