@@ -1,2 +1,28 @@
-# Numericl-calculations
-This repository features MATLAB implementations of numerical methods and 3D simulations, including LU decomposition, iterative solutions, and fin structure analysis. It provides accurate observations and solutions for engineering problems, emphasizing computational precision and efficiency.
+# Numerical Methods: Linear Systems and Initial-Value Problems
+
+A collection of early Python and MATLAB exercises exploring linear-system calculations and numerical methods for ordinary differential equations.
+
+## What is included
+
+| File | Focus |
+| --- | --- |
+| `Num1.py` | Interactive linear-system exercise using elimination, back substitution, and an iterative calculation. |
+| `Num2.py` | Fixed initial-value example using explicit Euler and Runge–Kutta methods. |
+| `Num3.py` | Interactive scalar initial-value problem using Euler and second-, third-, and fourth-order Runge–Kutta formulas. |
+| `amirhajibeygi.m` | MATLAB linear-system exercise. |
+| `oeuler.m` | MATLAB version of the fixed ODE example. |
+
+## Run the Python exercises
+
+```bash
+python -m pip install -r requirements.txt
+python Num2.py
+```
+
+`Num1.py` requests a matrix, right-hand side, and initial guess. `Num3.py` asks for a function, initial condition, step size, and final point. Run these interactive scripts only with inputs you trust; the symbolic-expression parser is not intended for untrusted input.
+
+## Interpretation
+
+These are educational implementations. The printed statements ranking the ODE methods are not error estimates and should not be treated as proof of accuracy for an arbitrary problem. Compare with a known solution and perform a step-size refinement study.
+
+The linear-system code should be checked carefully for the chosen matrix, including pivot handling, zero divisions, singularity, and residuals. In particular, column permutations affect the ordering of unknowns and must be accounted for. The code has not been independently validated for general matrices. MATLAB is needed for the `.m` files.
